@@ -1,0 +1,48 @@
+{
+  "agent_name": "Competitor Research Agent",
+  "agent_id": "696e6004e1e4c42b224b2870",
+  "test_message": "Electric Vehicles sector",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-19T16:49:03.731570",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "marketData": [
+        {
+          "company": "Tesla",
+          "marketShare": 26.5
+        },
+        {
+          "company": "Volkswagen",
+          "marketShare": 13.1
+        },
+        {
+          "company": "BYD",
+          "marketShare": 11.6
+        },
+        {
+          "company": "Ford",
+          "marketShare": 8.7
+        },
+        {
+          "company": "Others",
+          "marketShare": 40.1
+        }
+      ],
+      "data_period": "2024",
+      "sources": [
+        "Global EV Outlook 2024 - International Energy Agency",
+        "Electric Vehicle Market Analysis Q2 2024 - McKinsey & Company"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Competitor Research Agent",
+      "timestamp": "2024-02-01T15:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company\": \"Tesla\",\n    \"sector\": \"Electric Vehicles\",\n    \"marketData\": [\n      {\"company\": \"Tesla\", \"marketShare\": 26.5},\n      {\"company\": \"Volkswagen\", \"marketShare\": 13.1},\n      {\"company\": \"BYD\", \"marketShare\": 11.6},\n      {\"company\": \"Ford\", \"marketShare\": 8.7},\n      {\"company\": \"Others\", \"marketShare\": 40.1}\n    ],\n    \"data_period\": \"2024\",\n    \"sources\": [\n      \"Global EV Outlook 2024 - International Energy Agency\",\n      \"Electric Vehicle Market Analysis Q2 2024 - McKinsey & Company\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Competitor Research Agent\",\n    \"timestamp\": \"2024-02-01T15:00:00Z\"\n  }\n}"
+}

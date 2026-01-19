@@ -1,0 +1,76 @@
+{
+  "workflow_name": "Market Share Analyzer",
+  "workflow_description": "Analyzes company market share by identifying sector and researching competitors",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Company Name Input",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "market_analysis_coordinator",
+      "type": "Agent",
+      "label": "Market Analysis Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "696e6020c3a33af8ef063776",
+      "agent_type": "manager",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "sector_detection_agent",
+      "type": "Agent",
+      "label": "Sector Detection Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696e5fede1e4c42b224b286f",
+      "agent_type": "sub-agent",
+      "position": { "x": 700, "y": 100 }
+    },
+    {
+      "id": "competitor_research_agent",
+      "type": "Agent",
+      "label": "Competitor Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696e6004e1e4c42b224b2870",
+      "agent_type": "sub-agent",
+      "position": { "x": 700, "y": 300 }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Market Share Data",
+      "nodeCategory": "end",
+      "position": { "x": 1000, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "market_analysis_coordinator",
+      "label": "Company Name"
+    },
+    {
+      "source": "market_analysis_coordinator",
+      "target": "sector_detection_agent",
+      "label": "Identify Sector"
+    },
+    {
+      "source": "market_analysis_coordinator",
+      "target": "competitor_research_agent",
+      "label": "Research Competitors"
+    },
+    {
+      "source": "sector_detection_agent",
+      "target": "output_node",
+      "label": "Sector Data"
+    },
+    {
+      "source": "competitor_research_agent",
+      "target": "output_node",
+      "label": "Market Share Data"
+    }
+  ],
+  "created_at": "2026-01-19T00:00:00Z",
+  "last_updated": "2026-01-19T00:00:00Z"
+}

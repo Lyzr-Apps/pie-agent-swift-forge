@@ -1,0 +1,24 @@
+{
+  "agent_name": "Sector Detection Agent",
+  "agent_id": "696e5fede1e4c42b224b286f",
+  "test_message": "Tesla",
+  "expected_purpose": "parser",
+  "timestamp": "2026-01-19T16:48:57.886307",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "business_category": "Automotive",
+      "market_classification": "B2C",
+      "confidence": "high"
+    },
+    "metadata": {
+      "agent_name": "Sector Detection Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company\": \"Tesla\",\n    \"sector\": \"Electric Vehicles\",\n    \"business_category\": \"Automotive\",\n    \"market_classification\": \"B2C\",\n    \"confidence\": \"high\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Sector Detection Agent\",\n    \"timestamp\": \"2023-10-04T12:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,107 @@
+{
+  "agent_name": "Competitor Research Agent",
+  "agent_id": "696e6004e1e4c42b224b2870",
+  "agent_purpose": "research",
+  "description": "Researches competitors and their market share percentages in a given sector",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company": "string",
+      "sector": "string",
+      "marketData": [
+        {
+          "company": "string",
+          "marketShare": "number"
+        }
+      ],
+      "data_period": "string",
+      "sources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "marketData": [
+        {
+          "company": "Tesla",
+          "marketShare": 26.5
+        },
+        {
+          "company": "Volkswagen",
+          "marketShare": 13.1
+        },
+        {
+          "company": "BYD",
+          "marketShare": 11.6
+        },
+        {
+          "company": "Ford",
+          "marketShare": 8.7
+        },
+        {
+          "company": "Others",
+          "marketShare": 40.1
+        }
+      ],
+      "data_period": "2024",
+      "sources": [
+        "Global EV Outlook 2024 - International Energy Agency",
+        "Electric Vehicle Market Analysis Q2 2024 - McKinsey & Company"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Competitor Research Agent",
+      "timestamp": "2024-02-01T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-19T16:49:03.732139",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "marketData": [
+        {
+          "company": "Tesla",
+          "marketShare": 26.5
+        },
+        {
+          "company": "Volkswagen",
+          "marketShare": 13.1
+        },
+        {
+          "company": "BYD",
+          "marketShare": 11.6
+        },
+        {
+          "company": "Ford",
+          "marketShare": 8.7
+        },
+        {
+          "company": "Others",
+          "marketShare": 40.1
+        }
+      ],
+      "data_period": "2024",
+      "sources": [
+        "Global EV Outlook 2024 - International Energy Agency",
+        "Electric Vehicle Market Analysis Q2 2024 - McKinsey & Company"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Competitor Research Agent",
+      "timestamp": "2024-02-01T15:00:00Z"
+    }
+  },
+  "test_passed": true
+}

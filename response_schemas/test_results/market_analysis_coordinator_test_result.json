@@ -1,0 +1,59 @@
+{
+  "agent_name": "Market Analysis Coordinator",
+  "agent_id": "696e6020c3a33af8ef063776",
+  "test_message": "Analyze the market share for Tesla",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-19T16:48:55.486740",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "marketData": [
+        {
+          "company": "Tesla",
+          "marketShare": 22
+        },
+        {
+          "company": "Toyota",
+          "marketShare": 15
+        },
+        {
+          "company": "Volkswagen",
+          "marketShare": 13
+        },
+        {
+          "company": "Ford",
+          "marketShare": 10
+        },
+        {
+          "company": "BYD",
+          "marketShare": 8
+        },
+        {
+          "company": "Others",
+          "marketShare": 32
+        }
+      ],
+      "business_category": "Automotive",
+      "market_classification": "B2C",
+      "data_period": "2024",
+      "sources": [
+        "BloombergNEF Electric Vehicle Outlook 2024",
+        "International Energy Agency (IEA) Global EV Outlook 2024",
+        "Statista Global Market Share of Electric Vehicles 2024"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Market Analysis Coordinator",
+      "timestamp": "2024-06-12T14:30:00Z",
+      "sub_agents_used": [
+        "Sector Detection Agent",
+        "Competitor Research Agent"
+      ]
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company\": \"Tesla\",\n    \"sector\": \"Electric Vehicles\",\n    \"marketData\": [\n      {\"company\": \"Tesla\", \"marketShare\": 22},\n      {\"company\": \"Toyota\", \"marketShare\": 15},\n      {\"company\": \"Volkswagen\", \"marketShare\": 13},\n      {\"company\": \"Ford\", \"marketShare\": 10},\n      {\"company\": \"BYD\", \"marketShare\": 8},\n      {\"company\": \"Others\", \"marketShare\": 32}\n    ],\n    \"business_category\": \"Automotive\",\n    \"market_classification\": \"B2C\",\n    \"data_period\": \"2024\",\n    \"sources\": [\n      \"BloombergNEF Electric Vehicle Outlook 2024\",\n      \"International Energy Agency (IEA) Global EV Outlook 2024\",\n      \"Statista Global Market Share of Electric Vehicles 2024\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Market Analysis Coordinator\",\n    \"timestamp\": \"2024-06-12T14:30:00Z\",\n    \"sub_agents_used\": [\"Sector Detection Agent\", \"Competitor Research Agent\"]\n  }\n}"
+}

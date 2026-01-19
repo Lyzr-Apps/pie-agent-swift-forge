@@ -1,0 +1,47 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Sector Detection Agent",
+      "agent_id": "696e5fede1e4c42b224b286f",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "status": "created",
+      "schema_saved": true
+    },
+    {
+      "name": "Competitor Research Agent",
+      "agent_id": "696e6004e1e4c42b224b2870",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "status": "created",
+      "schema_saved": true
+    },
+    {
+      "name": "Market Analysis Coordinator",
+      "agent_id": "696e6020c3a33af8ef063776",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "696e5fede1e4c42b224b286f",
+        "696e6004e1e4c42b224b2870"
+      ],
+      "status": "created",
+      "schema_saved": true
+    }
+  ],
+  "total_agents": 3,
+  "manager_agents": 1,
+  "sub_agents": 2,
+  "standalone_agents": 0,
+  "last_updated": "2026-01-19T00:00:00Z"
+}

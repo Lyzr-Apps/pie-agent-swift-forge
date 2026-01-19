@@ -1,0 +1,52 @@
+{
+  "agent_name": "Sector Detection Agent",
+  "agent_id": "696e5fede1e4c42b224b286f",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes company name to identify industry sector, business category, and market classification",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company": "string",
+      "sector": "string",
+      "business_category": "string",
+      "market_classification": "string",
+      "confidence": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "business_category": "Automotive",
+      "market_classification": "B2C",
+      "confidence": "high"
+    },
+    "metadata": {
+      "agent_name": "Sector Detection Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-19T16:48:57.891423",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company": "Tesla",
+      "sector": "Electric Vehicles",
+      "business_category": "Automotive",
+      "market_classification": "B2C",
+      "confidence": "high"
+    },
+    "metadata": {
+      "agent_name": "Sector Detection Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
